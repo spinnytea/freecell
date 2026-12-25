@@ -146,7 +146,7 @@
 - IDEA (gameplay) (undo) Undo… redo?
   - if you undo, show/enable a redo button
   - allows you to manually replay
-- IDEA (motivation) (documentation) `/tutorial`
+- IDEA (4-priority) (motivation) (documentation) `/tutorial`
   - recreate the Game #5 documentation, forward linking back to original
 - IDEA (motivation) (documentation) recreate other references?
   - like /tutorial, but we link to other Resources on the [README](./README.md#resources)
